@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+   <meta charset="UTF-8">
+   <title>HTML меню батырмалармен</title>
+   <style>
+       body {
+           font-family: Arial, sans-serif;
+       }
+ 
+       .menu {
+           background-color: #333;
+           padding: 10px;
+       }
+ 
+       .menu ul {
+           list-style: none;
+           margin: 0;
+           padding: 0;
+           display: flex;
+           gap: 10px; /* Батырмалар арасындағы қашықтық */
+       }
+ 
+       /* Батырма стилі */
+       .menu button {
+           background-color: #444;
+           color: white;
+           border: none;
+           padding: 10px 20px;
+           cursor: pointer;
+           font-size: 16px;
+           transition: 0.3s;
+       }
+ 
+       /* Тінтуірді апарғандағы эффект */
+       .menu button:hover {
+           background-color: #555;
+       }
+   </style>
+</head>
+<body>
+ 
+   <nav class="menu">
+       <ul>
+           <li><button onclick="window.location.href='https://google.com'">Басты бет</button></li>
+           <li><button onclick="window.location.href='https://wikipedia.org'">Біз туралы</button></li>
+           <li><button onclick="window.location.href='https://github.com'">Қызметтер</button></li>
+           <li><button onclick="window.location.href='https://facebook.com'">Байланыс</button></li>
+       </ul>
+   </nav>
+ 
+</body>
+</html>
